@@ -1,0 +1,26 @@
+﻿# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+
+# Document Processing
+PyMuPDF
+Pillow
+
+# Data Processing
+numpy
+pandas
+
+# Environment
+python-dotenv
+
+# Testing
+pytest
+httpx
+
+# OCR and Computer Vision
+opencv-python
+pytesseract
+
